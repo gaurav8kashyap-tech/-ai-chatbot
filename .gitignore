@@ -1,11 +1,7 @@
 # Python
 backend/.venv/
-backend/__pycache__/
-backend/api/__pycache__/
-backend/config/__pycache__/
-backend/services/__pycache__/
-backend/schemas/__pycache__/
-backend/app/__pycache__/
+__pycache__/
+*.py[cod]
 
 backend/.env
 
