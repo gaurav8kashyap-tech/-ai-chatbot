@@ -6,9 +6,14 @@ app = FastAPI(
     title="GenAI Chatbot API",
     version="1.0"
 )
+
+origins = [
+    "http://localhost:5173",
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:4200", "http://localhost:5173"],  # <-- here
+    allow_origins=origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
